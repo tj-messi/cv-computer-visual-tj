@@ -1,0 +1,15 @@
+**
+!requirements.txt
+!start_server.py
+!index.html
+!styles.css
+!app.js
+!monitor.*
+!backend/
+!backend/*.py
+!backend/seed_data.json
+**/__pycache__/
+**/.env*
+**/client_data/
+**/data/
+**/*.db*

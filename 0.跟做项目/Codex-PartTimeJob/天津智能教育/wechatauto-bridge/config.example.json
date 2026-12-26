@@ -1,0 +1,26 @@
+{
+  "source_account": "replay-admin",
+  "groups": [
+    {
+      "group_id": "A",
+      "wechat_username": "replace-with-group-A-id@chatroom",
+      "labeling": "markers",
+      "question_marker": "[Q]",
+      "reply_marker": "[A]",
+      "members": [
+        {
+          "wechat_username": "wxid_replace_student_a",
+          "sender_role": "student",
+          "physflow_sender_id": "PF27001",
+          "job": "tutor"
+        },
+        {
+          "wechat_username": "wxid_replace_teacher_t1",
+          "sender_role": "teacher",
+          "physflow_sender_id": "t1",
+          "job": "tutor"
+        }
+      ]
+    }
+  ]
+}

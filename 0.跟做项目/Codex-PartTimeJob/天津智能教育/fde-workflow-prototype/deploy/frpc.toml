@@ -1,0 +1,11 @@
+# 客户端本地运行（需配合一台仅做流量转发的极简公网小跳板机，云端零数据落盘）
+serverAddr = "YOUR_RELAY_PUBLIC_IP"
+serverPort = 7000
+auth.token = "REPLACE_WITH_STRONG_TOKEN"
+
+[[proxies]]
+name = "physflow-web"
+type = "http"
+localIP = "127.0.0.1"
+localPort = 8765
+customDomains = ["ai.your-school-domain.com"]

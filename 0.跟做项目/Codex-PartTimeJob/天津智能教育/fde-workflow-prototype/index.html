@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhysFlow · 物理考研业务流与微信群监控中枢</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230F4C81'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='18' font-family='sans-serif' font-weight='bold'>Φ</text></svg>" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+    <aside class="sidebar" id="sidebar" aria-label="主导航">
+      <div class="sidebar-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(35 12 12)"></ellipse>
+            <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-35 12 12)"></ellipse>
+            <circle cx="12" cy="12" r="1.5" fill="currentColor"></circle>
+          </svg>
+        </span>
+        <div class="brand-copy">
+          <div class="brand-name">PhysFlow</div>
+          <div class="brand-sub">物理考研业务流中枢</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="sidebarNav">
+        <div class="nav-group-label">日常运营</div>
+        <button type="button" class="nav-item active" data-nav="overview">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect></svg>
+          <span class="nav-label">总览驾驶舱</span>
+        </button>
+
+        <button type="button" class="nav-item" data-nav="board">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="5" height="16" rx="1"></rect><rect x="9.5" y="4" width="5" height="11" rx="1"></rect><rect x="16" y="4" width="5" height="14" rx="1"></rect></svg>
+          <span class="nav-label">学生业务看板</span>
+          <span class="nav-count" id="navStudentCount">8</span>
+        </button>
+
+        <button type="button" class="nav-item" data-nav="wechat">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          <span class="nav-label">微信群监控面板</span>
+          <span class="nav-count danger" id="navTimeoutCount">0</span>
+        </button>
+
+        <div class="nav-group-label">基础资料库</div>
+        <button type="button" class="nav-item" data-nav="students-db">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          <span class="nav-label">学生数据库</span>
+          <span class="nav-count" id="navAllStudentCount">12</span>
+        </button>
+
+        <button type="button" class="nav-item" data-nav="teachers-db">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          <span class="nav-label">教师数据库</span>
+          <span class="nav-count" id="navTeacherCount">8</span>
+        </button>
+
+        <button type="button" class="nav-item" data-nav="schools">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+          <span class="nav-label">择校数据库</span>
+          <span class="nav-count" id="navSchoolCount">8</span>
+        </button>
+
+        <div class="nav-group-label">规则与系统</div>
+        <button type="button" class="nav-item" data-nav="alerts">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          <span class="nav-label">超时规则与告警中心</span>
+          <span class="nav-count warn" id="navHitlCount">0</span>
+        </button>
+
+        <button type="button" class="nav-item" data-nav="cli">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+          <span class="nav-label">WeChat CLI 与节点</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="node-status">
+          <span class="dot-ind ok"></span>
+          <div>
+            <div class="node-title">FastAPI + SQLite 在线</div>
+            <div class="node-sub" id="sidebarNodeMeta">本地数据隔离 · 同步 17 份 SOP</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn mobile-menu-btn" id="btnMenuToggle" aria-label="展开导航菜单" aria-expanded="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+          <h1 class="page-title" id="pageTitle">总览驾驶舱</h1>
+          <span class="page-subtitle" id="pageSubtitle">以学生（学号）为最小业务单元 · 咨询缴费 → 建群 → 服务全周期监控</span>
+        </div>
+
+        <div class="topbar-right">
+          <button type="button" class="btn btn-secondary" id="btnPiiToggle">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <span id="piiLabel">PII 脱敏：关</span>
+          </button>
+
+          <button type="button" class="btn btn-secondary" id="btnSimQuestion">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            模拟学生提问
+          </button>
+
+          <button type="button" class="btn btn-primary" id="btnAddStudent">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            录入新学生
+          </button>
+
+          <button type="button" class="icon-btn" id="btnResetDemo" title="重置为初始演示数据" aria-label="重置演示数据">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="workspace" id="workspace">
+        <div class="view-container" id="viewRoot"></div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Right Slide-over Student Profile Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="profile-drawer" id="profileDrawer" aria-hidden="true" aria-label="学生档案">
+    <div class="drawer-header" id="drawerHeader"></div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-footer" id="drawerFooter"></div>
+  </aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

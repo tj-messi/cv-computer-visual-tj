@@ -1,0 +1,73 @@
+:root{font:14px/1.55 "Microsoft YaHei",system-ui,sans-serif;color:#203648;background:#f6f8fa;--line:#dbe4eb;--blue:#0f4c81}
+*{box-sizing:border-box;letter-spacing:0}
+body,h1,h2,h3,p{margin:0}
+[hidden]{display:none!important}
+.wrap{width:min(1200px,94%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+header .wrap,header strong,.heading,.line,footer,nav,#health{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header .wrap{min-height:64px;padding:10px 0}
+header strong{color:var(--blue);font:700 21px system-ui;gap:9px}
+header span{border-left:1px solid var(--line);padding-left:14px}
+header small{margin-left:auto}
+small,.hint,summary{color:#536b7e;font-size:13px}
+h1{font-size:24px}h2{font-size:17px}h3{font-size:15px}
+.heading,.line{justify-content:space-between}
+.heading{margin:24px 0 16px}
+button,input,select{font:inherit;color:inherit;border:1px solid #bfceda;border-radius:6px;background:white;padding:7px 12px;min-height:36px;max-width:100%}
+button,summary{cursor:pointer}
+button:hover,button:focus-visible{color:var(--blue);border-color:#478bbf;background:#eff8ff}
+button.primary{color:white;background:var(--blue);border-color:var(--blue)}
+button.primary:hover{background:#17659f}
+button:disabled{opacity:.6;cursor:default}
+#login{max-width:380px;margin:12vh auto;padding:24px}
+label{display:block;margin:16px 0}
+input,select,#login button{display:block;width:100%;margin-top:6px}
+#groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}
+#pages,#messagePages,#taskPages{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#messagePages{margin-top:8px}
+#groups .initial{width:auto;min-width:36px;padding:0 6px;max-width:100%;height:auto;min-height:36px;border-radius:6px}
+#totals{color:#37556a}
+.task>div{min-width:0}
+article,#messages,details,.empty,#login{background:white;border:1px solid var(--line);border-radius:8px;padding:16px;overflow-wrap:anywhere}
+#groups article{border-top:3px solid #a0b4c4}
+#groups article.selected{border-top-color:#13649e;box-shadow:0 1px 5px #42586e15}
+.name{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.initial{display:grid;place-items:center;width:36px;height:36px;color:#14518b;background:#e6f1fc;border-radius:50%;font:bold 16px system-ui}
+#groups article:nth-child(2) .initial{background:#e3f5ef;color:#146751}
+#groups article:nth-child(3) .initial{background:#faf0df;color:#8a590e}
+.meta{margin:12px 0;min-height:22px;color:#546679}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.actions button,nav button{background:transparent;border:0;color:#175b94;padding:4px 0;min-height:30px}
+.actions button:hover{text-decoration:underline}
+.layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(320px,1fr);gap:24px;padding-bottom:40px}
+aside h2{margin:28px 0 16px}
+nav{gap:18px;border-bottom:1px solid var(--line);margin-bottom:12px}
+nav button{color:#536b7e;border-bottom:3px solid transparent;border-radius:0;padding:6px 1px}
+nav .active{color:var(--blue);border-color:var(--blue);font-weight:bold}
+#queue article,#batches article{margin-bottom:10px}
+.badge{color:#245a8b;background:#e9f3fc;font-size:12px;padding:3px 8px;border-radius:4px;white-space:nowrap}
+.done,.ok{color:#09684d;background:#e0f4ec}
+.review{color:#895400;background:#fff1ce}
+.overdue{color:#a43834;background:#ffe9e5}
+.archived{background:#edf1f4;color:#5e6c79}
+.task{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.task h3,.task p{margin:6px 0}
+.task small{display:block}
+.message{padding:10px 0;border-top:1px solid #edf1f4}
+.message p{margin-top:4px}
+#messages h3{margin-bottom:10px}
+#messages{max-height:330px;overflow:auto}
+pre{font:13px/1.8 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#486076}
+dialog{width:min(420px,94%);padding:24px;border:0;border-radius:8px;color:inherit}
+dialog::backdrop{background:#102a4060}
+footer{justify-content:flex-end;margin-top:20px}
+#notice{padding:9px 14px;margin-top:10px;background:#e4eff8;color:#124878;border-radius:6px}
+@media(max-width:850px){#groups{grid-template-columns:1fr 1fr}.layout{grid-template-columns:1fr;gap:0}}
+@media(max-width:560px){
+  #groups{grid-template-columns:1fr;gap:8px}
+  .wrap{width:92%}h1{font-size:21px}
+  header span{display:none}header .wrap{gap:7px}header small{font-size:12px}
+  .heading{margin:16px 0 12px}#health,nav{gap:9px}
+  .task{grid-template-columns:1fr}.task button{justify-self:start}
+  article{padding:12px}.meta{margin:6px 0}.actions{margin:0}
+}

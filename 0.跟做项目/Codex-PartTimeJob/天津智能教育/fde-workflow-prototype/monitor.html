@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhysFlow · 学生进度监督</title>
+  <link rel="stylesheet" href="/monitor.css">
+  <script defer src="/monitor.js"></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <strong><svg viewBox="0 0 34 34" width="30" height="30" aria-hidden="true"><rect width="34" height="34" rx="7" fill="#11629c"/><path d="M4 18h6l4-9 6 16 4-10 2 3h4" stroke="white" stroke-width="2.7" stroke-linejoin="round" fill="none"/></svg>PhysFlow</strong>
+    <span>私人群监督台</span><small>本机回放 · 零外发</small><button id="exit" hidden>退出</button>
+  </div></header>
+  <main class="wrap">
+    <div role="alert" id="notice" hidden></div>
+    <form id="login">
+      <h1>学生进度监督</h1>
+      <label>本次访问口令<input id="password" autocomplete="off" type="password" required></label>
+      <button class="primary">进入工作台</button>
+    </form>
+    <section id="desk" hidden>
+      <div class="heading"><h1>学生进度监督</h1><div id="health"></div></div>
+      <div class="line"><div id="totals"></div><div id="pages"></div></div>
+      <div id="groups"></div>
+      <div class="layout">
+        <section>
+          <div class="heading"><h2>跟进队列</h2><button class="primary" id="add">＋ 登记待办</button></div>
+          <nav id="tabs"></nav>
+          <div id="queue"></div>
+          <div id="taskPages"></div>
+        </section>
+        <aside>
+          <h2>只读群记录</h2>
+          <div id="messages"></div>
+          <div id="messagePages"></div>
+          <section id="approval"><h2>按教师合并预览</h2><div id="batches"></div>
+            <details><summary id="count"></summary><div id="inbox"></div></details>
+          </section>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <dialog><form id="edit">
+    <h2 id="caption"></h2>
+    <div id="fields"></div>
+    <footer><button type="button" id="cancel">取消</button><button class="primary">确认</button></footer>
+  </form></dialog>
+</body>
+</html>

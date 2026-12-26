@@ -1,0 +1,4 @@
+# 放在极简公网转发机上配合 frps，自动申请并续期 HTTPS 证书
+ai.your-school-domain.com {
+    reverse_proxy 127.0.0.1:8080
+}

@@ -1,0 +1,11 @@
+services:
+  physflow:
+    build: .
+    container_name: physflow-fde
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      - PHYSFLOW_DATA_DIR=/app/client_data/db
+    volumes:
+      - ./client_data:/app/client_data

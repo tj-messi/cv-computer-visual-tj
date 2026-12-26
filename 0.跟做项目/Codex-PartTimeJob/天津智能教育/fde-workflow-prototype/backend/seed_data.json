@@ -1,0 +1,1078 @@
+{
+  "piiMasked": false,
+  "schools": [
+    {
+      "id": "sch-1",
+      "name": "北京大学",
+      "college": "物理学院",
+      "city": "北京",
+      "tier": "C9 / 顶尖985",
+      "majorCode": "070200 物理学",
+      "subjects": "量子力学 + 普通物理（力热电光）",
+      "scoreLine26": 365,
+      "scoreHistory": "24年 360 / 25年 368 / 26年 365",
+      "ratio": "8.5 : 1",
+      "quota": "统招 42 人",
+      "difficulty": "冲刺",
+      "firstChoicePolicy": "保护一志愿 · 给分公允",
+      "books": "曾谨言《量子力学》、赵凯华《新概念物理》",
+      "retestWeight": "初试 60% + 复试 40%（重科研潜力与现场推导）",
+      "internalNote": "真题计算量较大，简并微扰与对称性分析高频出现；适合本科 985/物理强校、数学与量子基础扎实的学员冲刺。"
+    },
+    {
+      "id": "sch-2",
+      "name": "中国科学技术大学",
+      "college": "物理学院",
+      "city": "合肥",
+      "tier": "C9 / 顶尖985",
+      "majorCode": "070200 物理学",
+      "subjects": "617 普通物理A + 816 量子力学/电动力学",
+      "scoreLine26": 345,
+      "scoreHistory": "24年 335 / 25年 342 / 26年 345",
+      "ratio": "6.8 : 1",
+      "quota": "统招 68 人",
+      "difficulty": "冲刺",
+      "firstChoicePolicy": "绝对保护一志愿 · 公平透明",
+      "books": "张永德《量子力学》、郭硕鸿《电动力学》、程稼夫普物",
+      "retestWeight": "初试 50% + 复试 50%（笔试+面试）",
+      "internalNote": "招生体量大、对双非高分生相对友好；816 难度高且偏重物理图像与波导/微扰综合推导，需提前 8 个月系统刷真题。"
+    },
+    {
+      "id": "sch-3",
+      "name": "南京大学",
+      "college": "物理学院",
+      "city": "南京",
+      "tier": "C9 / 顶尖985",
+      "majorCode": "070200 物理学",
+      "subjects": "628 量子力学 + 802 普通物理一",
+      "scoreLine26": 350,
+      "scoreHistory": "24年 345 / 25年 352 / 26年 350",
+      "ratio": "6.2 : 1",
+      "quota": "统招 54 人",
+      "difficulty": "冲刺",
+      "firstChoicePolicy": "保护一志愿 · 不压分",
+      "books": "周世勋/曾谨言《量子力学》、程守洙《普通物理学》",
+      "retestWeight": "初试 60% + 复试 40%",
+      "internalNote": "凝聚态与声学国内顶尖，628 真题风格稳定、重基础概念与标准题型熟练度，性价比在 C9 物理中极高。"
+    },
+    {
+      "id": "sch-4",
+      "name": "复旦大学",
+      "college": "物理学系",
+      "city": "上海",
+      "tier": "C9 / 顶尖985",
+      "majorCode": "070200 物理学",
+      "subjects": "856 普通物理（力学/电磁学/光学/量子基础）",
+      "scoreLine26": 355,
+      "scoreHistory": "24年 350 / 25年 358 / 26年 355",
+      "ratio": "7.1 : 1",
+      "quota": "统招 38 人",
+      "difficulty": "冲刺",
+      "firstChoicePolicy": "保护一志愿 · 复试重英文文献",
+      "books": "赵凯华《光学》《电磁学》、贾起民《力学》",
+      "retestWeight": "初试 50% + 复试 50%",
+      "internalNote": "只考一门大综合 856，对跨考或光学/电磁学强的学生友好；但复试淘汰率略高，需提前准备专业英语与实验问答。"
+    },
+    {
+      "id": "sch-5",
+      "name": "浙江大学",
+      "college": "物理学院",
+      "city": "杭州",
+      "tier": "C9 / 顶尖985",
+      "majorCode": "070200 物理学",
+      "subjects": "720 量子力学 + 826 普通物理",
+      "scoreLine26": 348,
+      "scoreHistory": "24年 340 / 25年 350 / 26年 348",
+      "ratio": "6.5 : 1",
+      "quota": "统招 46 人",
+      "difficulty": "冲刺",
+      "firstChoicePolicy": "保护一志愿 · 题型灵活",
+      "books": "曾谨言《量子力学》、张三慧《大学物理学》",
+      "retestWeight": "初试 60% + 复试 40%",
+      "internalNote": "近年 720 量子力学偶尔出现开放性估算题，平时复习不能死记硬背，需结合课后习题做变式训练。"
+    },
+    {
+      "id": "sch-6",
+      "name": "武汉大学",
+      "college": "物理科学与技术学院",
+      "city": "武汉",
+      "tier": "985高校",
+      "majorCode": "070200 物理学",
+      "subjects": "653 量子力学 + 868 普通物理",
+      "scoreLine26": 325,
+      "scoreHistory": "24年 320 / 25年 328 / 26年 325",
+      "ratio": "4.6 : 1",
+      "quota": "统招 55 人",
+      "difficulty": "稳妥",
+      "firstChoicePolicy": "保护一志愿 · 扩招友好",
+      "books": "周世勋《量子力学教程》、程守洙《普通物理学》",
+      "retestWeight": "初试 60% + 复试 40%",
+      "internalNote": "中游 985 中性价比非常高的稳妥选择，真题重复率适中，按标准一轮+二轮真题节奏很容易拿到 125+ 专业课高分。"
+    },
+    {
+      "id": "sch-7",
+      "name": "华中科技大学",
+      "college": "物理学院",
+      "city": "武汉",
+      "tier": "985高校",
+      "majorCode": "070200 物理学",
+      "subjects": "601 数学（自命题）+ 807 量子力学/普物",
+      "scoreLine26": 320,
+      "scoreHistory": "24年 315 / 25年 322 / 26年 320",
+      "ratio": "4.2 : 1",
+      "quota": "统招 60 人",
+      "difficulty": "稳妥",
+      "firstChoicePolicy": "保护一志愿 · 给分偏宽",
+      "books": "周世勋《量子力学》、赵凯华《电磁学》",
+      "retestWeight": "初试 60% + 复试 40%",
+      "internalNote": "引力实验与精密测量方向实力强劲；自命题数学难度低于数一，适合高数一般但专业课扎实的学生。"
+    },
+    {
+      "id": "sch-8",
+      "name": "华东师范大学",
+      "college": "物理与电子科学学院",
+      "city": "上海",
+      "tier": "985高校",
+      "majorCode": "070200 物理学",
+      "subjects": "619 普通物理 + 817 量子力学",
+      "scoreLine26": 315,
+      "scoreHistory": "24年 310 / 25年 318 / 26年 315",
+      "ratio": "3.8 : 1",
+      "quota": "统招 48 人",
+      "difficulty": "保底",
+      "firstChoicePolicy": "保护一志愿 · 不歧视本科",
+      "books": "程守洙《普通物理学》、周世勋《量子力学教程》",
+      "retestWeight": "初试 50% + 复试 50%",
+      "internalNote": "光学与精密光谱全国前列，上海地区 985 里上岸门槛最友好的一档，适合求稳留沪或双非逆袭学员作为保底/目标校。"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "tch-1",
+      "empNo": "T001",
+      "name": "陆明远",
+      "role": "学习规划",
+      "specialty": "C9 物理全程规划 / 择校评估",
+      "education": "北京大学 · 理论物理硕士",
+      "status": "在岗",
+      "avgResponse": "18m",
+      "historyStudents": 42,
+      "joinDate": "2024-03-01",
+      "leaveDate": "",
+      "note": "核心规划主管，擅长北大、南大方向全年复习节奏制定。"
+    },
+    {
+      "id": "tch-2",
+      "empNo": "T002",
+      "name": "陈致远",
+      "role": "学科答疑",
+      "specialty": "量子力学（曾谨言 / 北大真题）",
+      "education": "清华大学 · 物理学博士在读",
+      "status": "在岗",
+      "avgResponse": "26m",
+      "historyStudents": 35,
+      "joinDate": "2024-06-15",
+      "leaveDate": "",
+      "note": "量子力学主力答疑老师，手写推导清晰。"
+    },
+    {
+      "id": "tch-3",
+      "empNo": "T003",
+      "name": "周景澄",
+      "role": "学科答疑",
+      "specialty": "电动力学 / 电磁波与波导",
+      "education": "中国科学技术大学 · 物理学硕士",
+      "status": "在岗",
+      "avgResponse": "29m",
+      "historyStudents": 28,
+      "joinDate": "2024-09-01",
+      "leaveDate": "",
+      "note": "熟悉中科大 816 与电磁场边界条件专题。"
+    },
+    {
+      "id": "tch-4",
+      "empNo": "T004",
+      "name": "许清禾",
+      "role": "学习规划",
+      "specialty": "复旦 856 / 浙大择校与规划",
+      "education": "复旦大学 · 光学硕士",
+      "status": "在岗",
+      "avgResponse": "16m",
+      "historyStudents": 31,
+      "joinDate": "2024-08-10",
+      "leaveDate": "",
+      "note": "复旦光学方向上岸经验丰富，学员续费率高。"
+    },
+    {
+      "id": "tch-5",
+      "empNo": "T005",
+      "name": "赵衡",
+      "role": "学科答疑",
+      "specialty": "普通物理（光学 / 力学 / 电磁学）",
+      "education": "南京大学 · 凝聚态物理硕士",
+      "status": "在岗",
+      "avgResponse": "12m",
+      "historyStudents": 39,
+      "joinDate": "2024-05-20",
+      "leaveDate": "",
+      "note": "答疑响应速度全组第一，连续 4 周零超时。"
+    },
+    {
+      "id": "tch-6",
+      "empNo": "T006",
+      "name": "林博润",
+      "role": "学科答疑",
+      "specialty": "热力学与统计物理 / 量子力学",
+      "education": "浙江大学 · 物理学硕士",
+      "status": "在岗",
+      "avgResponse": "15m",
+      "historyStudents": 24,
+      "joinDate": "2025-03-01",
+      "leaveDate": "",
+      "note": "负责南大、浙大热统与量子方向答疑。"
+    },
+    {
+      "id": "tch-7",
+      "empNo": "T007",
+      "name": "顾嘉宁",
+      "role": "教务班主任",
+      "specialty": "建群交付 / 课程开通 / 物料寄送",
+      "education": "华东师范大学 · 物理教育本科",
+      "status": "离职",
+      "avgResponse": "22m",
+      "historyStudents": 64,
+      "joinDate": "2023-10-01",
+      "leaveDate": "2026-08-31",
+      "note": "已于 2026-08 离职读博，名下 26 届学员已全部交接给许清禾与苏念安。"
+    },
+    {
+      "id": "tch-8",
+      "empNo": "T008",
+      "name": "韩叙白",
+      "role": "学科答疑",
+      "specialty": "数学物理方法 / 理论力学",
+      "education": "上海交通大学 · 物理学硕士",
+      "status": "离职",
+      "avgResponse": "31m",
+      "historyStudents": 19,
+      "joinDate": "2024-04-01",
+      "leaveDate": "2026-06-15",
+      "note": "毕业入职半导体企业离职，历史答疑笔记已归档至机构知识库。"
+    }
+  ],
+  "historyStudents": [
+    {
+      "id": "his-2601",
+      "examYear": 2026,
+      "studentNo": "PF26001",
+      "name": "王宇",
+      "school": "武汉大学 · 物理学院",
+      "appliedSchool": "北京大学 · 物理学",
+      "admittedSchool": "北京大学 · 物理学",
+      "admittedTier": "C9",
+      "totalScore": 396,
+      "majorScore": 136,
+      "majorDetail": "量子 136 / 普物 132",
+      "outcome": "一志愿上岸",
+      "plannerId": "tch-1",
+      "tutorId": "tch-2",
+      "referralsBrought": 2,
+      "note": "26届高分上岸北大，已转介绍 27 届学员周明远（PF27001）等 2 人。"
+    },
+    {
+      "id": "his-2602",
+      "examYear": 2026,
+      "studentNo": "PF26002",
+      "name": "李思哲",
+      "school": "四川大学 · 物理学院",
+      "appliedSchool": "南京大学 · 物理学",
+      "admittedSchool": "南京大学 · 物理学",
+      "admittedTier": "C9",
+      "totalScore": 381,
+      "majorScore": 129,
+      "majorDetail": "628量子 129 / 802普物 126",
+      "outcome": "一志愿上岸",
+      "plannerId": "tch-1",
+      "tutorId": "tch-6",
+      "referralsBrought": 1,
+      "note": "初试复试双稳，已转介绍同校学妹江若宁（PF27003）。"
+    },
+    {
+      "id": "his-2603",
+      "examYear": 2026,
+      "studentNo": "PF26003",
+      "name": "张衡",
+      "school": "吉林大学 · 物理学院",
+      "appliedSchool": "复旦大学 · 物理学（856）",
+      "admittedSchool": "复旦大学 · 物理学（856）",
+      "admittedTier": "C9",
+      "totalScore": 378,
+      "majorScore": 131,
+      "majorDetail": "856普物 131",
+      "outcome": "一志愿上岸",
+      "plannerId": "tch-4",
+      "tutorId": "tch-5",
+      "referralsBrought": 1,
+      "note": "光学专题提分明显，已转介绍吴晨曦（PF27005）。"
+    },
+    {
+      "id": "his-2604",
+      "examYear": 2026,
+      "studentNo": "PF26004",
+      "name": "刘泽楷",
+      "school": "兰州大学 · 物理学院",
+      "appliedSchool": "中国科学技术大学 · 物理学",
+      "admittedSchool": "中国科学技术大学 · 物理学",
+      "admittedTier": "C9",
+      "totalScore": 369,
+      "majorScore": 121,
+      "majorDetail": "617普物 124 / 816电动力 121",
+      "outcome": "一志愿上岸",
+      "plannerId": "tch-1",
+      "tutorId": "tch-3",
+      "referralsBrought": 0,
+      "note": "中科大一志愿稳稳上岸。"
+    },
+    {
+      "id": "his-2605",
+      "examYear": 2026,
+      "studentNo": "PF26005",
+      "name": "徐嘉航",
+      "school": "湖南大学 · 物理学院",
+      "appliedSchool": "浙江大学 · 物理学",
+      "admittedSchool": "华东师范大学 · 物理学",
+      "admittedTier": "985",
+      "totalScore": 341,
+      "majorScore": 114,
+      "majorDetail": "720量子 114 / 826普物 118",
+      "outcome": "调剂上岸",
+      "plannerId": "tch-4",
+      "tutorId": "tch-6",
+      "referralsBrought": 0,
+      "note": "初试略差浙大复试线 7 分，辅导复试成功调剂华东师大 985。"
+    },
+    {
+      "id": "his-2501",
+      "examYear": 2025,
+      "studentNo": "PF25001",
+      "name": "陈诺",
+      "school": "大连理工大学 · 物理学院",
+      "appliedSchool": "复旦大学 · 物理学",
+      "admittedSchool": "复旦大学 · 物理学",
+      "admittedTier": "C9",
+      "totalScore": 384,
+      "majorScore": 133,
+      "majorDetail": "856普物 133",
+      "outcome": "一志愿上岸",
+      "plannerId": "tch-4",
+      "tutorId": "tch-5",
+      "referralsBrought": 2,
+      "note": "25届标杆案例，后续连续转介绍 2 位学员。"
+    },
+    {
+      "id": "his-2502",
+      "examYear": 2025,
+      "studentNo": "PF25002",
+      "name": "宋知远",
+      "school": "西安电子科技大学 · 物理学院",
+      "appliedSchool": "南京大学 · 物理学",
+      "admittedSchool": "南京大学 · 物理学",
+      "admittedTier": "C9",
+      "totalScore": 372,
+      "majorScore": 125,
+      "majorDetail": "628量子 125 / 802普物 122",
+      "outcome": "一志愿上岸",
+      "plannerId": "tch-1",
+      "tutorId": "tch-6",
+      "referralsBrought": 1,
+      "note": "跨方向冲刺南大凝聚态成功。"
+    },
+    {
+      "id": "his-2503",
+      "examYear": 2025,
+      "studentNo": "PF25003",
+      "name": "方沐阳",
+      "school": "苏州大学 · 物理学院",
+      "appliedSchool": "浙江大学 · 物理学",
+      "admittedSchool": "浙江大学 · 物理学",
+      "admittedTier": "C9",
+      "totalScore": 366,
+      "majorScore": 123,
+      "majorDetail": "720量子 123",
+      "outcome": "一志愿上岸",
+      "plannerId": "tch-4",
+      "tutorId": "tch-2",
+      "referralsBrought": 0,
+      "note": "双一流逆袭 C9 物理代表学员。"
+    },
+    {
+      "id": "his-2504",
+      "examYear": 2025,
+      "studentNo": "PF25004",
+      "name": "高远",
+      "school": "重庆大学 · 物理学院",
+      "appliedSchool": "北京大学 · 物理学",
+      "admittedSchool": "未录取（转就业）",
+      "admittedTier": "-",
+      "totalScore": 346,
+      "majorScore": 119,
+      "majorDetail": "量子 119 / 普物 116",
+      "outcome": "未录取",
+      "plannerId": "tch-1",
+      "tutorId": "tch-2",
+      "referralsBrought": 0,
+      "note": "英语单科略弱，考后选择进入光学研究院工作。"
+    },
+    {
+      "id": "his-2401",
+      "examYear": 2024,
+      "studentNo": "PF24001",
+      "name": "叶清扬",
+      "school": "山东大学 · 物理学院",
+      "appliedSchool": "中国科学技术大学 · 物理学",
+      "admittedSchool": "中国科学技术大学 · 物理学",
+      "admittedTier": "C9",
+      "totalScore": 379,
+      "majorScore": 128,
+      "majorDetail": "617普物 128 / 816 125",
+      "outcome": "一志愿上岸",
+      "plannerId": "tch-1",
+      "tutorId": "tch-3",
+      "referralsBrought": 2,
+      "note": "24届高分典范，目前在中科大攻读量子信息硕士。"
+    },
+    {
+      "id": "his-2402",
+      "examYear": 2024,
+      "studentNo": "PF24002",
+      "name": "苏瑾",
+      "school": "郑州大学 · 物理学院",
+      "appliedSchool": "武汉大学 · 物理学",
+      "admittedSchool": "武汉大学 · 物理学",
+      "admittedTier": "985",
+      "totalScore": 358,
+      "majorScore": 126,
+      "majorDetail": "653量子 126 / 868普物 124",
+      "outcome": "一志愿上岸",
+      "plannerId": "tch-7",
+      "tutorId": "tch-5",
+      "referralsBrought": 1,
+      "note": "双一流稳扎稳打一志愿上岸武大物理。"
+    },
+    {
+      "id": "his-2403",
+      "examYear": 2024,
+      "studentNo": "PF24003",
+      "name": "程逸飞",
+      "school": "南昌大学 · 物理与材料学院",
+      "appliedSchool": "南京大学 · 物理学",
+      "admittedSchool": "华中科技大学 · 物理学",
+      "admittedTier": "985",
+      "totalScore": 339,
+      "majorScore": 112,
+      "majorDetail": "628量子 112",
+      "outcome": "调剂上岸",
+      "plannerId": "tch-7",
+      "tutorId": "tch-8",
+      "referralsBrought": 0,
+      "note": "调剂阶段快速锁定华科补录名额，顺利上岸 985。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "name": "学科答疑 SLA 超时阈值",
+      "desc": "专属微信群学生提问超过该时长未回复即触发告警",
+      "value": 30,
+      "unit": "分钟",
+      "enabled": true
+    },
+    {
+      "id": "r2",
+      "name": "规划与教务 SLA 超时阈值",
+      "desc": "学习规划或教务类提问超时阈值",
+      "value": 45,
+      "unit": "分钟",
+      "enabled": true
+    },
+    {
+      "id": "r3",
+      "name": "建群筹备滞留预警",
+      "desc": "处于「2 建群」环节超过该天数自动标红提醒",
+      "value": 5,
+      "unit": "天",
+      "enabled": true
+    }
+  ],
+  "hitlDrafts": [
+    {
+      "id": "hitl-1",
+      "studentId": "stu-301",
+      "title": "1v1 课后学情反馈草稿 · 量子力学一轮",
+      "createdAt": "今天 15:40",
+      "status": "pending",
+      "content": "【本周学习反馈 · 陈思远】\n1. 本周完成表象变换与 Dirac 符号专题，核心推导准确率高。\n2. 简并微扰矩阵元化简速度仍可提升，建议先用对称性判零再计算。\n3. 下周安排：定态微扰论 + 北大近 5 年同类真题精练（每日 2.5h）。\n4. 如做题遇到卡点，随时在专属群里拍照提问，老师 30 分钟内响应。"
+    },
+    {
+      "id": "hitl-2",
+      "studentId": "stu-302",
+      "title": "阶段进度调整沟通草稿 · 电动力学",
+      "createdAt": "今天 14:15",
+      "status": "pending",
+      "content": "【阶段规划调整建议 · 林子轩】\n1. 近期波导与电磁波传播章节练习量略落后计划 3 天，属正常难点过渡。\n2. 已为你缩减非核心拓展题，本周集中攻克矩形波导边界条件与截止频率。\n3. 今晚答疑老师会针对 TE10 模单独发一份手写步骤拆解，先吃透这 3 道母题。"
+    }
+  ],
+  "alertLogs": [
+    {
+      "time": "今天 16:50",
+      "channel": "企微 + 邮件",
+      "target": "陈致远（量子答疑）",
+      "summary": "PF27006 专属群答疑已超时 48m（阈值 30m），已升级提醒"
+    },
+    {
+      "time": "今天 16:32",
+      "channel": "企业微信",
+      "target": "陆明远（规划）",
+      "summary": "PF27003 建群筹备已进行 4 天，快递物料待签收跟进"
+    }
+  ],
+  "cliLogs": [
+    "[16:50:12] POST /api/wechat/webhook 200 OK · group=PF27006 · SLA=48m (TIMEOUT)",
+    "[16:46:05] POST /api/wechat/webhook 200 OK · group=PF27007 · intent=电动力学答疑",
+    "[16:20:01] ComplianceGuard initialized · 6 forbidden keywords loaded",
+    "[16:00:00] Synced 17 SOP documents from ai-edu-workflow-kb"
+  ],
+  "students": [
+    {
+      "id": "stu-101",
+      "studentNo": "PF27001",
+      "stage": 1,
+      "updatedAt": "10 分钟前",
+      "stageTimeline": {
+        "1": {
+          "entered": "2026-12-10",
+          "days": 1
+        },
+        "2": null,
+        "3": null
+      },
+      "consult": {
+        "name": "周明远",
+        "school": "武汉大学 · 物理科学与技术学院（23级）",
+        "packageName": "27考研全程一对一VIP",
+        "amount": 19800,
+        "payStatus": "已全款",
+        "payDate": "2026-12-11",
+        "referrer": "王宇（26届上岸北大）",
+        "channel": "老生转介绍",
+        "note": "本科力学和电动力学基础较好，目标冲刺 C9 物理学，希望尽快进入择校评估。"
+      },
+      "onboarding": {
+        "groupCreated": false,
+        "groupName": "",
+        "schoolSelectStatus": "未开始",
+        "targetSchool": "",
+        "schoolSelectNote": "",
+        "courseStatus": "待开通",
+        "courseDetail": "",
+        "expressStatus": "待寄出",
+        "expressTracking": "",
+        "expressItems": "《物理考研核心讲义》全套 + 近十年真题册"
+      },
+      "service": {
+        "planner": "陆明远",
+        "planStatus": "待制定",
+        "planStage": "未启动",
+        "planLogs": [],
+        "tutor": "待分配",
+        "qaStatus": "未开始",
+        "qaPendingMinutes": 0,
+        "qaLogs": [],
+        "chatMessages": []
+      }
+    },
+    {
+      "id": "stu-102",
+      "studentNo": "PF27002",
+      "stage": 1,
+      "updatedAt": "1 小时前",
+      "stageTimeline": {
+        "1": {
+          "entered": "2026-12-07",
+          "days": 4
+        },
+        "2": null,
+        "3": null
+      },
+      "consult": {
+        "name": "沈佳宜",
+        "school": "华中科技大学 · 物理学院（23级）",
+        "packageName": "27考研量子+普物定向班",
+        "amount": 12800,
+        "payStatus": "已付定金",
+        "payDate": "2026-12-10",
+        "referrer": "无",
+        "channel": "B站",
+        "note": "通过B站量子力学公开课加微信，预计本周五补齐尾款后建群。"
+      },
+      "onboarding": {
+        "groupCreated": false,
+        "groupName": "",
+        "schoolSelectStatus": "未开始",
+        "targetSchool": "",
+        "schoolSelectNote": "",
+        "courseStatus": "待开通",
+        "courseDetail": "",
+        "expressStatus": "待寄出",
+        "expressTracking": "",
+        "expressItems": "量子力学精讲讲义 + 普物真题精编"
+      },
+      "service": {
+        "planner": "待分配",
+        "planStatus": "待制定",
+        "planStage": "未启动",
+        "planLogs": [],
+        "tutor": "待分配",
+        "qaStatus": "未开始",
+        "qaPendingMinutes": 0,
+        "qaLogs": [],
+        "chatMessages": []
+      }
+    },
+    {
+      "id": "stu-201",
+      "studentNo": "PF27003",
+      "stage": 2,
+      "updatedAt": "25 分钟前",
+      "stageTimeline": {
+        "1": {
+          "entered": "2026-12-05",
+          "days": 2
+        },
+        "2": {
+          "entered": "2026-12-07",
+          "days": 4
+        },
+        "3": null
+      },
+      "consult": {
+        "name": "江若宁",
+        "school": "四川大学 · 物理学院（23级）",
+        "packageName": "27考研全程一对一VIP",
+        "amount": 19800,
+        "payStatus": "已全款",
+        "payDate": "2026-12-07",
+        "referrer": "李思哲（同校学长）",
+        "channel": "老生转介绍",
+        "note": "重点关注南大/复旦两所院校对比。"
+      },
+      "onboarding": {
+        "groupCreated": true,
+        "groupName": "PF27003 江若宁-南大物理27",
+        "schoolSelectStatus": "已定校",
+        "targetSchool": "南京大学 · 物理学（628+802）",
+        "schoolSelectNote": "已完成 1v1 择校评估，确定冲南大。",
+        "courseStatus": "已开通",
+        "courseDetail": "已开通网校账号（量子+热统+普物全程班）",
+        "expressStatus": "已寄出",
+        "expressTracking": "SF148920384712",
+        "expressItems": "南大 628/802 专属讲义 + 历年真题套装"
+      },
+      "service": {
+        "planner": "陆明远",
+        "planStatus": "待制定",
+        "planStage": "待首节规划课",
+        "planLogs": [
+          {
+            "time": "2026-12-10 19:20",
+            "text": "已预约本周六晚 20:00 开展首节全程复习规划课。"
+          }
+        ],
+        "tutor": "林博润（热统/量子）",
+        "qaStatus": "待回复",
+        "qaPendingMinutes": 18,
+        "qaLogs": [],
+        "chatMessages": [
+          {
+            "role": "teacher",
+            "sender": "陆明远（规划）",
+            "time": "昨天 19:20",
+            "text": "若宁你好，专属服务群已建好，纸质讲义已寄出顺丰 SF148920384712。"
+          },
+          {
+            "role": "student",
+            "sender": "江若宁",
+            "time": "今天 16:58",
+            "text": "老师好，网校已经登进去了，请问周六晚上的南大 628 规划课需要提前预习哪几章？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stu-202",
+      "studentNo": "PF27004",
+      "stage": 2,
+      "updatedAt": "2 小时前",
+      "stageTimeline": {
+        "1": {
+          "entered": "2026-12-07",
+          "days": 1
+        },
+        "2": {
+          "entered": "2026-12-08",
+          "days": 3
+        },
+        "3": null
+      },
+      "consult": {
+        "name": "赵子涵",
+        "school": "山东大学 · 物理学院（23级）",
+        "packageName": "27考研全程一对一VIP",
+        "amount": 18800,
+        "payStatus": "已全款",
+        "payDate": "2026-12-08",
+        "referrer": "无",
+        "channel": "小红书",
+        "note": "数学基础不错，专业课希望系统补强电动力学。"
+      },
+      "onboarding": {
+        "groupCreated": false,
+        "groupName": "待定校后建群",
+        "schoolSelectStatus": "择校评估中",
+        "targetSchool": "中科大 / 浙大（二选一）",
+        "schoolSelectNote": "已收集本科成绩单，等待本周四择校面谈拍板。",
+        "courseStatus": "已开通",
+        "courseDetail": "已开通先导基础课（高数物理方法 + 普物基础）",
+        "expressStatus": "待寄出",
+        "expressTracking": "",
+        "expressItems": "待定校后按目标院校打包寄出"
+      },
+      "service": {
+        "planner": "许清禾",
+        "planStatus": "待制定",
+        "planStage": "择校中",
+        "planLogs": [],
+        "tutor": "待定校后匹配",
+        "qaStatus": "未开始",
+        "qaPendingMinutes": 0,
+        "qaLogs": [],
+        "chatMessages": []
+      }
+    },
+    {
+      "id": "stu-203",
+      "studentNo": "PF27005",
+      "stage": 2,
+      "updatedAt": "昨天 17:40",
+      "stageTimeline": {
+        "1": {
+          "entered": "2026-12-04",
+          "days": 2
+        },
+        "2": {
+          "entered": "2026-12-06",
+          "days": 5
+        },
+        "3": null
+      },
+      "consult": {
+        "name": "吴晨曦",
+        "school": "吉林大学 · 物理学院（23级）",
+        "packageName": "27考研核心进阶班",
+        "amount": 15800,
+        "payStatus": "已全款",
+        "payDate": "2026-12-06",
+        "referrer": "张衡（26届学员）",
+        "channel": "微信社群",
+        "note": "目标复旦光学方向，时间充裕。"
+      },
+      "onboarding": {
+        "groupCreated": true,
+        "groupName": "PF27005 吴晨曦-复旦物理27",
+        "schoolSelectStatus": "已定校",
+        "targetSchool": "复旦大学 · 物理学（856普物）",
+        "schoolSelectNote": "已锁定复旦 856，重点攻克光学与电磁学。",
+        "courseStatus": "待开通",
+        "courseDetail": "待教务老师审核开通 856 专属题库权限",
+        "expressStatus": "已签收",
+        "expressTracking": "SF148911223344",
+        "expressItems": "复旦 856 普物讲义 + 光学专题册"
+      },
+      "service": {
+        "planner": "许清禾",
+        "planStatus": "待制定",
+        "planStage": "待开通课程后启动",
+        "planLogs": [],
+        "tutor": "赵衡（普物光学）",
+        "qaStatus": "已闭环",
+        "qaPendingMinutes": 0,
+        "qaLogs": [],
+        "chatMessages": [
+          {
+            "role": "student",
+            "sender": "吴晨曦",
+            "time": "昨天 16:10",
+            "text": "老师，快递讲义已经签收啦，非常厚实！"
+          },
+          {
+            "role": "teacher",
+            "sender": "许清禾（规划）",
+            "time": "昨天 16:22",
+            "text": "收到就好！856 题库账号今天教务正在走开通流程，开通后发你登录指引。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stu-301",
+      "studentNo": "PF27006",
+      "stage": 3,
+      "updatedAt": "刚刚",
+      "stageTimeline": {
+        "1": {
+          "entered": "2026-11-16",
+          "days": 2
+        },
+        "2": {
+          "entered": "2026-11-18",
+          "days": 3
+        },
+        "3": {
+          "entered": "2026-11-21",
+          "days": 20
+        }
+      },
+      "consult": {
+        "name": "陈思远",
+        "school": "北京师范大学 · 物理与天文学院（23级）",
+        "packageName": "27考研全程一对一VIP",
+        "amount": 21800,
+        "payStatus": "已全款",
+        "payDate": "2026-11-18",
+        "referrer": "无",
+        "channel": "知乎",
+        "note": "目标北大物理，已稳定进入一轮强化阶段。"
+      },
+      "onboarding": {
+        "groupCreated": true,
+        "groupName": "PF27006 陈思远-北大物理27",
+        "schoolSelectStatus": "已定校",
+        "targetSchool": "北京大学 · 物理学（量子+普物）",
+        "schoolSelectNote": "目标北大理论物理方向。",
+        "courseStatus": "已开通",
+        "courseDetail": "全套课程 + 北大真题精讲已开通",
+        "expressStatus": "已签收",
+        "expressTracking": "SF147720193811",
+        "expressItems": "北大量子力学讲义 + 普物全套 + 真题卷"
+      },
+      "service": {
+        "planner": "陆明远",
+        "planStatus": "正常推进",
+        "planStage": "量子力学一轮 · 微扰论与散射",
+        "planLogs": [
+          {
+            "time": "2026-12-09 21:00",
+            "text": "完成一轮第 4 周复盘，表象变换掌握扎实，下周进入定态微扰论。"
+          },
+          {
+            "time": "2026-12-02 20:30",
+            "text": "调整每日刷题配比：量子 2.5h + 普物 1.5h。"
+          }
+        ],
+        "tutor": "陈致远（量子答疑）",
+        "qaStatus": "超时待回复",
+        "qaPendingMinutes": 48,
+        "qaLogs": [
+          {
+            "time": "今天 16:28",
+            "text": "学生提问：陈老师好，请问北大 2022 真题第三题简并微扰的矩阵元怎么化简更快？"
+          },
+          {
+            "time": "昨天 19:05",
+            "text": "陈致远已回复：附手写推导过程，强调利用宇称对称性直接判零。"
+          }
+        ],
+        "chatMessages": [
+          {
+            "role": "teacher",
+            "sender": "陈致远（量子答疑）",
+            "time": "昨天 19:05",
+            "text": "昨天那道谐振子微扰题先看宇称奇偶性，奇次幂矩阵元直接为零，省一半计算量。"
+          },
+          {
+            "role": "student",
+            "sender": "陈思远",
+            "time": "今天 16:28",
+            "text": "陈老师好，请问北大 2022 真题第三题简并微扰的矩阵元怎么化简更快？我算出来非对角元消不掉。"
+          },
+          {
+            "role": "system",
+            "sender": "SLA 监控",
+            "time": "今天 16:58",
+            "text": "已超过答疑 SLA 阈值（30 分钟），已向陈致远下发企微 + 邮件提醒。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stu-302",
+      "studentNo": "PF27007",
+      "stage": 3,
+      "updatedAt": "18 分钟前",
+      "stageTimeline": {
+        "1": {
+          "entered": "2026-11-09",
+          "days": 1
+        },
+        "2": {
+          "entered": "2026-11-10",
+          "days": 4
+        },
+        "3": {
+          "entered": "2026-11-14",
+          "days": 27
+        }
+      },
+      "consult": {
+        "name": "林子轩",
+        "school": "电子科技大学 · 物理学院（23级）",
+        "packageName": "27考研全程一对一VIP",
+        "amount": 19800,
+        "payStatus": "已全款",
+        "payDate": "2026-11-10",
+        "referrer": "周明（线下宣讲推荐）",
+        "channel": "线下宣讲",
+        "note": "电动力学较薄弱，需要高频督学与答疑跟进。"
+      },
+      "onboarding": {
+        "groupCreated": true,
+        "groupName": "PF27007 林子轩-中科大物理27",
+        "schoolSelectStatus": "已定校",
+        "targetSchool": "中国科学技术大学 · 物理学（617+816）",
+        "schoolSelectNote": "已定中科大普通物理 + 量子力学/电动力学。",
+        "courseStatus": "已开通",
+        "courseDetail": "全套课程 + 电动力学专项训练已开通",
+        "expressStatus": "已签收",
+        "expressTracking": "SF146609812345",
+        "expressItems": "中科大真题全解 + 电动力学专题讲义"
+      },
+      "service": {
+        "planner": "陆明远",
+        "planStatus": "需调整",
+        "planStage": "电动力学 · 电磁波传播与波导",
+        "planLogs": [
+          {
+            "time": "2026-12-08 18:10",
+            "text": "近期波导章节进度落后 3 天，已缩减非核心习题，聚焦高频考点。"
+          }
+        ],
+        "tutor": "周景澄（电动力答疑）",
+        "qaStatus": "超时待回复",
+        "qaPendingMinutes": 37,
+        "qaLogs": [
+          {
+            "time": "今天 16:39",
+            "text": "学生提问：周老师，矩形波导 TE10 模的截止频率边界条件推导卡住了，有点跟不上节奏。"
+          }
+        ],
+        "chatMessages": [
+          {
+            "role": "student",
+            "sender": "林子轩",
+            "time": "今天 16:39",
+            "text": "周老师，矩形波导 TE10 模的截止频率边界条件推导卡住了，这章感觉有点跟不上节奏。"
+          },
+          {
+            "role": "system",
+            "sender": "SLA 监控",
+            "time": "今天 17:09",
+            "text": "已超过答疑 SLA 阈值（30 分钟），检测到负向情绪关键词「跟不上」，建议优先介入。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stu-303",
+      "studentNo": "PF27008",
+      "stage": 3,
+      "updatedAt": "3 小时前",
+      "stageTimeline": {
+        "1": {
+          "entered": "2026-11-20",
+          "days": 2
+        },
+        "2": {
+          "entered": "2026-11-22",
+          "days": 2
+        },
+        "3": {
+          "entered": "2026-11-24",
+          "days": 17
+        }
+      },
+      "consult": {
+        "name": "张景行",
+        "school": "南开大学 · 物理科学学院（23级）",
+        "packageName": "27考研全程一对一VIP",
+        "amount": 19800,
+        "payStatus": "已全款",
+        "payDate": "2026-11-22",
+        "referrer": "无",
+        "channel": "B站",
+        "note": "自律性强，每周固定周日晚上做阶段复盘。"
+      },
+      "onboarding": {
+        "groupCreated": true,
+        "groupName": "PF27008 张景行-复旦物理27",
+        "schoolSelectStatus": "已定校",
+        "targetSchool": "复旦大学 · 物理学（856普物）",
+        "schoolSelectNote": "已定复旦 856 方向。",
+        "courseStatus": "已开通",
+        "courseDetail": "全套课程 + 光学实验专题已开通",
+        "expressStatus": "已签收",
+        "expressTracking": "SF146888991122",
+        "expressItems": "复旦 856 讲义 + 历年真题"
+      },
+      "service": {
+        "planner": "许清禾",
+        "planStatus": "正常推进",
+        "planStage": "普通物理一轮 · 波动光学",
+        "planLogs": [
+          {
+            "time": "2026-12-10 21:30",
+            "text": "干涉与衍射章节测试 88 分，节奏稳定，按计划推进偏振光学。"
+          }
+        ],
+        "tutor": "赵衡（普物答疑）",
+        "qaStatus": "已闭环",
+        "qaPendingMinutes": 0,
+        "qaLogs": [
+          {
+            "time": "今天 13:40",
+            "text": "赵衡已回复：夫琅禾费单缝衍射半波带法图解已发群，学生确认已理解。"
+          }
+        ],
+        "chatMessages": [
+          {
+            "role": "student",
+            "sender": "张景行",
+            "time": "今天 13:26",
+            "text": "赵老师，夫琅禾费单缝衍射的半波带法和积分法在暗纹条件上怎么对应记忆？"
+          },
+          {
+            "role": "teacher",
+            "sender": "赵衡（普物答疑）",
+            "time": "今天 13:40",
+            "text": "记住核心：偶数个半波带两两相消即暗纹（a sinθ = kλ），积分法 sin(u)/u=0 给出的 u=kπ 完全等价。"
+          },
+          {
+            "role": "student",
+            "sender": "张景行",
+            "time": "今天 13:44",
+            "text": "明白了，谢谢赵老师！"
+          }
+        ]
+      }
+    }
+  ]
+}

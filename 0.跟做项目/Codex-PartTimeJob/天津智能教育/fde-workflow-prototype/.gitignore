@@ -1,0 +1,9 @@
+﻿data/
+client_data/
+*.db
+*.log
+*.pid
+__pycache__/
+*.pyc
+.env*
+*.db-*
