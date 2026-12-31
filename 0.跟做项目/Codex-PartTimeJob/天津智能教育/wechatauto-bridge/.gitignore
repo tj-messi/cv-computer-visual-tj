@@ -12,7 +12,9 @@ wechatauto_db/
 models/
 report/.tmp/
 daily_report_config.json
+reminder_config.json
 reports/
+dist/
 torchinductor_*/
 physflow_wechatauto_*/
 .semantic-venv/

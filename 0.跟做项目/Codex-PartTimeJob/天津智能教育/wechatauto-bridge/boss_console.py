@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import os
 import signal
+import socket
 import subprocess
 import sys
 import time
@@ -11,6 +12,17 @@ import webbrowser
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+
+
+def pick_free_port(preferred: int) -> int:
+    for port in range(preferred, preferred + 30):
+        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+            try:
+                s.bind(("127.0.0.1", port))
+                return port
+            except OSError:
+                continue
+    return preferred
 
 
 def load_dotenv() -> dict[str, str]:
@@ -34,6 +46,7 @@ def main(argv: list[str] | None = None) -> int:
     env["PYTHONUTF8"] = "1"
     env.setdefault("DAILY_REPORT_ADMIN_KEY", "PhysFlowLive2026!")
     env.setdefault("PHYSFLOW_BRIDGE_ADMIN_KEY", env["DAILY_REPORT_ADMIN_KEY"])
+    port = pick_free_port(args.port)
     semantic_python = HERE / ".semantic-venv" / "Scripts" / "python.exe"
     if semantic_python.exists():
         env.setdefault("PHYSFLOW_SEMANTIC_PYTHON", str(semantic_python))
@@ -42,13 +55,15 @@ def main(argv: list[str] | None = None) -> int:
     flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
     try:
         daily = subprocess.Popen(
-            [sys.executable, "-u", str(HERE / "daily_report.py"), "serve", "--port", str(args.port)],
+            [sys.executable, "-u", str(HERE / "daily_report.py"), "serve", "--port", str(port)],
             cwd=str(HERE), env=env,
         )
         children.append(daily)
-        print(f"群聊日报工作台：http://127.0.0.1:{args.port}/", flush=True)
-        print("日报工作台访问口令：" + env["DAILY_REPORT_ADMIN_KEY"], flush=True)
-        if not args.no_monitor:
+        print(f"老板驾驶舱：http://127.0.0.1:{port}/", flush=True)
+        print("驾驶舱访问口令：" + env["DAILY_REPORT_ADMIN_KEY"], flush=True)
+        monitor_available = ((HERE / "wechatauto_bridge.py").exists()
+                             and (HERE.parent / "fde-workflow-prototype").exists())
+        if not args.no_monitor and monitor_available:
             monitor = subprocess.Popen(
                 [sys.executable, "-u", str(HERE / "wechatauto_bridge.py"),
                  "--config", str(HERE / "config.json"), "live",
@@ -58,9 +73,11 @@ def main(argv: list[str] | None = None) -> int:
             )
             children.append(monitor)
             print("PhysFlow 实时监控口令：" + env["PHYSFLOW_BRIDGE_ADMIN_KEY"], flush=True)
+        elif not args.no_monitor:
+            print("本包为秘书工作台（驾驶舱 + 日报 + 提醒 + Bot）；未包含实时监控模块。", flush=True)
         if not args.no_open:
             time.sleep(1.5)
-            webbrowser.open(f"http://127.0.0.1:{args.port}/")
+            webbrowser.open(f"http://127.0.0.1:{port}/")
         print("老板端已启动；按 Ctrl+C 可同时停止两个服务。", flush=True)
         while True:
             time.sleep(1)

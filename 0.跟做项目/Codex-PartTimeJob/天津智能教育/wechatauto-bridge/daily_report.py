@@ -33,6 +33,7 @@ HERE = Path(__file__).resolve().parent
 ENV_PATH = HERE / ".env"
 CONFIG_PATH = HERE / "daily_report_config.json"
 UI_PATH = HERE / "daily_report_ui.html"
+COCKPIT_PATH = HERE / "boss_cockpit.html"
 
 DEFAULT_MODEL = "deepseek-v4.1-flash-1214"
 DEFAULT_BASE_URL = "https://www.pomoai.ai/v1"
@@ -455,7 +456,15 @@ class _ReportHandler(BaseHTTPRequestHandler):
     def do_GET(self):
         parsed = urllib.parse.urlparse(self.path)
         path = parsed.path
-        if path in ("/", "/index.html"):
+        if path in ("/", "/index.html", "/cockpit"):
+            raw = COCKPIT_PATH.read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(raw)))
+            self.end_headers()
+            self.wfile.write(raw)
+            return
+        if path in ("/daily", "/daily/"):
             raw = UI_PATH.read_bytes()
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
@@ -480,6 +489,31 @@ class _ReportHandler(BaseHTTPRequestHandler):
                            "auto_generate": reporter.config.auto_generate,
                            "report_dir": str(reporter.report_root)},
                 "reports": reporter.list_reports(),
+            })
+        if path == "/api/cockpit/overview":
+            from boss_cockpit_api import build_overview
+            return self._json(200, build_overview(reporter, self.server.get_db()))
+        if path == "/api/cockpit/review":
+            q = urllib.parse.parse_qs(parsed.query)
+            period = (q.get("period") or ["daily"])[0]
+            if period not in ("daily", "weekly", "monthly"):
+                return self._json(400, {"error": "period must be daily/weekly/monthly"})
+            try:
+                from boss_cockpit_api import build_review
+                return self._json(200, build_review(reporter, period, (q.get("date") or [None])[0]))
+            except ValueError as exc:
+                return self._json(400, {"error": str(exc)})
+        if path == "/api/cockpit/reminders":
+            from reminder_engine import sync_candidates, list_items, summary, load_config as load_reminder_config
+            from wecom_client import WeComClient
+            sync_candidates(reporter)
+            cfg = load_reminder_config()
+            return self._json(200, {
+                "items": list_items(), "summary": summary(),
+                "config": {"enabled": cfg.enabled, "quiet_start": cfg.quiet_start,
+                           "quiet_end": cfg.quiet_end, "cooldown_minutes": cfg.cooldown_minutes,
+                           "pending_statuses": cfg.pending_statuses},
+                "wecom": WeComClient().status(),
             })
         if path == "/api/reports":
             q = urllib.parse.parse_qs(parsed.query)
@@ -543,6 +577,28 @@ class _ReportHandler(BaseHTTPRequestHandler):
                 reporter.config.selected_groups = list(dict.fromkeys(groups))
                 save_config(reporter.config)
             return self._json(200, {"selected_groups": reporter.config.selected_groups})
+        if path == "/api/cockpit/assistant":
+            from boss_cockpit_api import ask_assistant
+            try:
+                return self._json(200, ask_assistant(reporter, self.server.get_db(), str(data.get("message", ""))))
+            except ValueError as exc:
+                return self._json(400, {"error": str(exc)})
+            except Exception as exc:
+                return self._json(500, {"error": f"{type(exc).__name__}: {exc}"})
+        if path == "/api/cockpit/reminders/send":
+            from reminder_engine import send_pending
+            from wecom_client import WeComClient
+            try:
+                result = send_pending(WeComClient(), dry_run=bool(data.get("dry_run", True)))
+                return self._json(200, result)
+            except Exception as exc:
+                return self._json(500, {"error": f"{type(exc).__name__}: {exc}"})
+        if path == "/api/cockpit/reminders/resolve":
+            from reminder_engine import set_state
+            item_id = str(data.get("id") or "")
+            if not item_id or not set_state(item_id, "resolved"):
+                return self._json(404, {"error": "reminder not found"})
+            return self._json(200, {"ok": True})
         if path == "/api/generate":
             date_str = str(data.get("date") or datetime.now().strftime("%Y-%m-%d"))
             try:
@@ -649,7 +705,7 @@ def cmd_serve(args) -> int:
     stop = threading.Event()
     if not args.no_schedule:
         threading.Thread(target=_scheduler_loop, args=(reporter, stop), daemon=True).start()
-    print(f"群聊日报工作台 · http://{args.host}:{server.server_address[1]}/", flush=True)
+    print(f"老板驾驶舱 · http://{args.host}:{server.server_address[1]}/", flush=True)
     print("访问口令：" + key, flush=True)
     try:
         server.serve_forever()

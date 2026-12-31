@@ -1,0 +1,15 @@
+{
+  "teacher_map": {
+    "老师A": {
+      "wecom_userid": "replace-with-wecom-userid",
+      "enabled": true
+    }
+  },
+  "reminder": {
+    "enabled": true,
+    "quiet_start": "22:00",
+    "quiet_end": "08:00",
+    "cooldown_minutes": 60,
+    "pending_statuses": ["未回复"]
+  }
+}

@@ -119,6 +119,39 @@ class SemanticVerifier:
                 "best_question": questions[best]}
 
 
+class OnnxSemanticVerifier(SemanticVerifier):
+    """Portable backend: BGE ONNX + tokenizers + onnxruntime (no torch)."""
+
+    def __init__(self, model_path: str | os.PathLike[str] = DEFAULT_MODEL):
+        import numpy as np
+        import onnxruntime as ort
+        from tokenizers import Tokenizer
+
+        folder = Path(model_path)
+        onnx_path = folder / "model.onnx"
+        if not onnx_path.exists():
+            raise RuntimeError(f"ONNX model not found: {onnx_path}")
+        self._np = np
+        self._sess = ort.InferenceSession(str(onnx_path), providers=["CPUExecutionProvider"])
+        tok = Tokenizer.from_file(str(folder / "tokenizer.json"))
+        tok.enable_truncation(max_length=512)
+        tok.enable_padding(pad_id=0, pad_token="[PAD]")
+        self._tokenizer = tok
+        self.model_path = str(folder)
+
+    def _embed(self, texts: list[str]):
+        np = self._np
+        enc = self._tokenizer.encode_batch(texts)
+        ids = np.array([e.ids for e in enc], dtype=np.int64)
+        mask = np.array([e.attention_mask for e in enc], dtype=np.int64)
+        tt = np.array([e.type_ids for e in enc], dtype=np.int64)
+        out = self._sess.run(["last_hidden_state"], {
+            "input_ids": ids, "attention_mask": mask, "token_type_ids": tt,
+        })[0]
+        v = out[:, 0, :]
+        return v / np.linalg.norm(v, axis=1, keepdims=True)
+
+
 def make_handler(verifier: SemanticVerifier, thresholds: dict | None = None):
     class Handler(BaseHTTPRequestHandler):
         server_version = "PhysFlowSemantic/1.0"
@@ -162,7 +195,8 @@ def main() -> int:
     parser.add_argument("--port", type=int, default=0)
     parser.add_argument("--model", default=str(DEFAULT_MODEL))
     args = parser.parse_args()
-    verifier = SemanticVerifier(args.model)
+    model_dir = Path(args.model)
+    verifier = OnnxSemanticVerifier(args.model) if (model_dir / "model.onnx").exists() else SemanticVerifier(args.model)
     server = ThreadingHTTPServer(("127.0.0.1", args.port), make_handler(verifier))
     port = server.server_address[1]
     print(json.dumps({"ready": True, "port": port, "model": args.model}, ensure_ascii=False), flush=True)
